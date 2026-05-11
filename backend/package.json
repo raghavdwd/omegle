@@ -7,7 +7,7 @@
     "@types/bun": "latest"
   },
   "scripts": {
-    "dev": "bun run index.ts",
+    "dev": "bun --watch run index.ts",
     "build": "tsc -b",
     "start": "bun run index.ts"
   },
